@@ -1,0 +1,159 @@
+/* ==========================================================================
+   ARENA PRO SPORTS — ESTILIZAÇÃO EXTERNA (assets/css/estilo.css)
+   Conceito: Leveza, frescor e confiança institucional.
+   Paleta: Fundo do topo em Azul Claro (#E0F2FE / #BAE6FD), detalhes em
+           Azul Marinho (#03045E / #0A2463) e textos em Preto (#111827).
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. CONFIGURAÇÕES GERAIS E RESET
+   Remove margens padrão do navegador e define tipografia de fácil leitura.
+   -------------------------------------------------------------------------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.corpo-catalogo {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F8FAFC; /* Fundo geral claro para transmitir leveza */
+    color: #111827;            /* Preto grafite para leitura confortável */
+    line-height: 1.65;
+}
+
+/* --------------------------------------------------------------------------
+   2. CABEÇALHO CENTRALIZADO COM FUNDO AZUL CLARO E DETALHES AZUL MARINHO
+   -------------------------------------------------------------------------- */
+#topo-institucional {
+    background-color: #E0F2FE;
+    color: #03045E;
+    text-align: center;
+    border-bottom: 4px solid #03045E; /* Detalhe inferior em azul marinho */
+}
+
+.container-topo {
+    padding: 46px 20px 34px 20px;
+    background: linear-gradient(180deg, #E0F2FE 0%, #BAE6FD 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#topo-institucional h1 {
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: #03045E; /* Título centralizado em azul marinho */
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+#topo-institucional p {
+    color: #0A2463; /* Azul marinho médio para o subtítulo */
+    font-size: 1.05rem;
+    max-width: 720px;
+}
+
+/* Barra de navegação em Azul Marinho */
+.navegacao-principal {
+    background-color: #03045E;
+    padding: 12px 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.lista-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.lista-menu a {
+    color: #E0F2FE;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.lista-menu a:hover {
+    background-color: #BAE6FD; /* Destaque azul claro ao passar o mouse */
+    color: #03045E;
+}
+
+/* --------------------------------------------------------------------------
+   3. CONTAINER PRINCIPAL E BLOCOS DE SEÇÃO
+   Centraliza o conteúdo na tela e organiza cada tópico em cartões limpos.
+   -------------------------------------------------------------------------- */
+#area-principal {
+    max-width: 1120px;
+    width: 92%;
+    margin: 36px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+.bloco-conteudo {
+    background-color: #FFFFFF;
+    padding: 34px 38px;
+    border-radius: 10px;
+    border: 1px solid #DBEAFE;
+    border-top: 4px solid #03045E; /* Detalhe superior em azul marinho */
+    box-shadow: 0 4px 16px rgba(3, 4, 94, 0.05);
+}
+
+.cabecalho-secao {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 10px;
+}
+
+.numero-secao {
+    background-color: #BAE6FD; /* Fundo azul claro */
+    color: #03045E;            /* Texto em azul marinho */
+    border: 1px solid #03045E;
+    font-weight: 800;
+    font-size: 0.95rem;
+    padding: 5px 12px;
+    border-radius: 6px;
+}
+
+.cabecalho-secao h2 {
+    color: #03045E;
+    font-size: 1.5rem;
+}
+
+.descricao-secao {
+    color: #374151;
+    margin-bottom: 24px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #E0F2FE;
+}
+
+.bloco-conteudo h3 {
+    color: #0A2463;
+    font-size: 1.15rem;
+    margin: 22px 0 12px 0;
+}
+
+/* --------------------------------------------------------------------------
+   4. LISTAS E GLOSSÁRIO (Seção 01)
+   -------------------------------------------------------------------------- */
+.grade-listas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 18px;
+}
